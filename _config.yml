@@ -20,7 +20,7 @@ source-code: https://github.com/SLNC-DIMP/...
 # title of site appears in banner
 title: 10 Million Book Challenge Resources
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: From NCpedia and NC Digital Collections #Digital Collection Magic with Static Web Technologies
+tagline: From NCpedia and NC Digital Collections and across DNCR sections #Digital Collection Magic with Static Web Technologies
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
 description: Resources related to the monthly themes of the North Carolina Department of Public Instruction's 10 Million Book Challenge.
@@ -50,10 +50,10 @@ metadata: bookchallenge-metadata
 #   Enter information for your organization (replacing the CDIL links and name below) if you'd like to brand your site with a logo
 #   To remove the branding, comment out these values, or delete them. 
 #
-organization-name: "Library of North Carolina"
-organization-link: https://library.nc.gov/
+organization-name: "North Carolina Digital Collections"
+organization-link: https://digital.ncdcr.gov/
 organization-logo-banner: https://static.quartexcollections.com/ncdcr/media-file/89e5af66-ebbd-428d-9dcb-dd8353724866-mastheadsingle.jpg
-organization-logo-nav: /assets/img/library_logo_sml.png
+organization-logo-nav: /assets/img/logo_ncdc_white.png
 
 ##########
 # ROBOTS EXCLUDE

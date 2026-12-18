@@ -7,3 +7,6 @@ warning,
 danger,
 light,
 dark,
+main, #8e2681
+other, #013a71
+second, #f48e1d
