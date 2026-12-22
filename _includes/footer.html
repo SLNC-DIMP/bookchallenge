@@ -25,7 +25,7 @@
         </div>
 
         <div class="col-md-5 mt-3 text-center">
-            {% if site.organization-logo-nav %} <p class="text-white text-md-end" id="footer-credits"></p>
+            {% if site.organization-logo-nav %} <p class="text-white text-md-end" id="footer-credits">
                 <a id="footer-logo" href="{{ site.organization-link }}" target="_blank" rel="noopener">
                     <img style="width: 195px;height:auto;padding-left:25px" id="footer-logo" class="img-fluid" src="{{ site.organization-logo-nav | relative_url }}" alt="{{ site.organization-name | escape }} logo">
                 </a>
@@ -37,7 +37,6 @@
                   <img style="width: 175px;height:auto;" src="{{ '/assets/img/logo_dncr_new.png' | relative_url }}" class="img-fluid" alt="Logo of NC Department of Natural and Cultural Resources" >
                 </a>
             </p>
-             
              <p class="text-white text-md-end" id="footer-credits">
                  <em style="font-size: .70em;">funding and support from</em>
                  <a id="footer-logo" href="https://www.imls.gov/" target="_blank" rel="noopener" title="Institute of Museum and Library Services">
