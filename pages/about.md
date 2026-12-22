@@ -31,6 +31,6 @@ The 10 Million Book Challenge is a year-long reading celebration for every North
 
 Beginning in January 2027, students across North Carolina will log the books they read — in class, at home, at the library, or anywhere a good story finds them — and watch their school, their community, and their state build toward one shared number: 10 million.
 
-{% include feature/card.html objectid="/objects/small/book005_story.jpg" alt="Collage of Story Trails" text="Story Trails are a great way to read outside, find one near you!" centered="true" width="100" link="https://library.nc.gov/nc-literary-trails/story-trails-north-carolina" %}
+{% include feature/card.html objectid="/objects/small/book005_story_sm.jpg.jpg" alt="Collage of Story Trails" text="Story Trails are a great way to read outside, find one near you!" centered="true" width="100" link="https://library.nc.gov/nc-literary-trails/story-trails-north-carolina" %}
 
 <!--{% include feature/card.html header="_____ Calendar" heading_level="h3" alt="" objectid="/objects/___.jpg" text="View the Calendar" centered="true" caption=false width="50" link="" %}-->
