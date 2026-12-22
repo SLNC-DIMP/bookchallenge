@@ -44,3 +44,10 @@ a:hover{
     background-color: #f48e1d;
     border-color: #8e2681;
 }
+.btn-light, .btn-light:hover{
+    background-image: linear-gradient(white,#fff 6%,#f0f0f0);
+    -webkit-filter: none;
+    filter: none;
+    border: 1px solid #dedede;
+    color: #000;
+}
